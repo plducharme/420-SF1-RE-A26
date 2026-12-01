@@ -29,9 +29,16 @@ class DictionnaireFrancais:
             self.dictionnaire_termes[terme_dictionnaire.terme] = terme_dictionnaire
 
     def rechercher_termes(self, terme_a_rechercher: str):
-        pass
-
+        # Solution 1
+        for terme in self.dictionnaire_termes.keys():
+            if terme_a_rechercher in terme:
+                print(self.dictionnaire_termes[terme])
+        # Solution 2
+        for cle, terme in self.dictionnaire_termes.items():
+            if cle.find(terme_a_rechercher) != -1:
+                print(terme)
 
 dictionnaire_francais = DictionnaireFrancais()
 dictionnaire_francais.creer_dictionnaire_termes()
-print(dictionnaire_francais.dictionnaire_termes)
+
+dictionnaire_francais.rechercher_termes("langouste")
