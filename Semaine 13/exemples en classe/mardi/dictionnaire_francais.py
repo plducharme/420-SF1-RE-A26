@@ -1,4 +1,5 @@
 import csv
+from terme_dictionnaire import TermeDictionnaire
 
 
 def importer_data() -> list:
@@ -14,6 +15,26 @@ def importer_data() -> list:
         return termes
 
 
-termes_dicts = importer_data()
 
 
+
+
+class DictionnaireFrancais:
+    def __init__(self):
+        self.dictionnaire_termes = {}
+
+    def creer_dictionnaire_termes(self):
+        termes_dicts = importer_data()
+
+        dictionnaire_francais = {}
+
+        for t in termes_dicts:
+            terme_dictionnaire = TermeDictionnaire(t["Termes_Officialises"], t["Domaines"], t["Definition"],
+                                                   t["Equivalent_anglais"])
+
+            self.dictionnaire_termes[terme_dictionnaire.terme] = terme_dictionnaire
+
+
+dictionnaire_francais = DictionnaireFrancais()
+dictionnaire_francais.creer_dictionnaire_termes()
+print(dictionnaire_francais.dictionnaire_termes)
