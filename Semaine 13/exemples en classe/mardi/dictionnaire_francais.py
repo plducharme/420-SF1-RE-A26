@@ -15,10 +15,6 @@ def importer_data() -> list:
         return termes
 
 
-
-
-
-
 class DictionnaireFrancais:
     def __init__(self):
         self.dictionnaire_termes = {}
@@ -34,6 +30,9 @@ class DictionnaireFrancais:
 
             self.dictionnaire_termes[terme_dictionnaire.terme] = terme_dictionnaire
 
+
+    def rechercher_terms(self, terme_a_rechercher: str):
+        pass
 
 dictionnaire_francais = DictionnaireFrancais()
 dictionnaire_francais.creer_dictionnaire_termes()
