@@ -27,8 +27,8 @@ class Personne:
 
 
 # Ex d’utilisation : on crée deux objets de type personnes
-mireille = Personne("Mireille", "Gagné", 3, 1.2)
-salim = Personne("Salim", "Rajhi", 9, 1.85)
+mireille = Personne("Gagné", "Mireille", 3, 1.2)
+salim = Personne( "Rajhi", "Salim", 9, 1.85)
 # p3= Personne("Sarah", "Rajhi")
 # On appelle des méthodes sur ces objets
 mireille.vieillir()
