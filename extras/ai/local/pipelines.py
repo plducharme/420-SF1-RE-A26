@@ -1,7 +1,6 @@
 # doit installer PyTorch (torch) et transformers (transformers) pour exécuter ce code
 # Attention, le package torch est très volumineux
 # La génération d'images nécessite un GPU (carte graphique) avec au moins 16 Go de mémoire
-# Pour le moment, sentencepiece supporte uniquement Python <=3.11
 # pour faciliter le tout: dans le répertoire, pip install -r requirements.txt
 import datetime
 import os
