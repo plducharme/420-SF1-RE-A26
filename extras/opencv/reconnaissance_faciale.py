@@ -1,4 +1,5 @@
 # cv2: installer package opencv-python
+# installer package: opencv-contrib-python
 # les fichiers haarcascade_frontalface_default.xml, haarcascade_eye.xml et haarcascade_smile.xml sont disponibles à :
 # https://github.com/opencv/opencv/tree/master/data/haarcascades ou dans le répertoire data du package
 
