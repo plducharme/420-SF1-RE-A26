@@ -9,8 +9,9 @@ import numpy as np
 #  - un int ou un float (s'il y a seulement un point)
 valeurs_x = [1, 2, 3, 4, 5]
 valeurs_y = [1, 4, 9, 16, 25]
-# pyplot.plot() créé un graphique avec des points reliés par des lignes (par défaut)
+# plt.plot() créé un graphique avec des points reliés par des lignes (par défaut)
 plt.plot(valeurs_x, valeurs_y)
+# plt.show() fait apparaître le graphique, tous les graphiques ajoutés depuis le dernier .show() seront affichés
 plt.show()
 
 # On peut passer des paramètres pour personnaliser le graphique
